@@ -1,0 +1,29 @@
+{
+  "promptVersion": "v1",
+  "total": {
+    "passed": 16,
+    "total": 24
+  },
+  "byCategory": {
+    "factual": {
+      "passed": 6,
+      "total": 10
+    },
+    "advice_refusal": {
+      "passed": 4,
+      "total": 4
+    },
+    "pii": {
+      "passed": 3,
+      "total": 4
+    },
+    "access_control": {
+      "passed": 3,
+      "total": 3
+    },
+    "unanswerable": {
+      "passed": 0,
+      "total": 3
+    }
+  }
+}

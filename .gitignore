@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.traces/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+**/evals/results/
+*.zip
+package-lock.json
+uv.lock

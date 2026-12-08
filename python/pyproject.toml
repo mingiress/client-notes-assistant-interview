@@ -1,0 +1,14 @@
+[project]
+name = "client-notes-assistant"
+version = "1.0.0"
+description = "Iress Client Notes Assistant - AI Engineering Coding Challenge"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

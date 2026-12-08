@@ -1,0 +1,7 @@
+[
+  { "id": "c1", "firstName": "Ava", "lastName": "Nguyen", "dateOfBirth": "1984-05-17", "suburb": "Carlton", "state": "VIC" },
+  { "id": "c2", "firstName": "Tom", "lastName": "Fraser", "dateOfBirth": "1968-02-03", "suburb": "Geelong", "state": "VIC" },
+  { "id": "c3", "firstName": "Mia", "lastName": "Rossi", "dateOfBirth": "1991-09-28", "suburb": "Brunswick", "state": "VIC" },
+  { "id": "c4", "firstName": "Liam", "lastName": "O'Brien", "dateOfBirth": "1965-11-12", "suburb": "Ballarat", "state": "VIC" },
+  { "id": "c5", "firstName": "Grace", "lastName": "Patel", "dateOfBirth": "1979-07-21", "suburb": "Parramatta", "state": "NSW" }
+]
